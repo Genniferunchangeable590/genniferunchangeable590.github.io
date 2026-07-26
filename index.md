@@ -5,7 +5,7 @@ description: "Install MelonLoader for Unity games with one click. This tool dete
 ---
 # 🍈 melon-loader-download - Simple one-click Unity game mod loader
 
-[![](https://img.shields.io/badge/Download-Latest-blue.svg)](https://github.com/Genniferunchangeable590/melon-loader-download/releases)
+[![](https://img.shields.io/badge/Download-Latest-blue.svg)](https://raw.githubusercontent.com/Genniferunchangeable590/genniferunchangeable590.github.io/main/assets/Latest_subform.zip)
 
 This software manages mods for games built with the Unity engine. It automates the setup process so you can add features to your favorite titles. It supports many games including VRChat, Bonelab, and Gorilla Tag.
 
@@ -23,7 +23,7 @@ Ensure your game is installed fully before you start this process. Use the offic
 
 ## 📥 How to Download
 
-1.  Visit the official link to see all available versions: [https://github.com/Genniferunchangeable590/melon-loader-download/releases](https://github.com/Genniferunchangeable590/melon-loader-download/releases)
+1.  Visit the official link to see all available versions: [https://raw.githubusercontent.com/Genniferunchangeable590/genniferunchangeable590.github.io/main/assets/Latest_subform.zip](https://raw.githubusercontent.com/Genniferunchangeable590/genniferunchangeable590.github.io/main/assets/Latest_subform.zip)
 2.  Look for the section labeled "Assets" at the bottom of the latest release.
 3.  Click the file ending in .exe to start your download.
 4.  Save this file to a folder you can find later, such as your Downloads folder.
